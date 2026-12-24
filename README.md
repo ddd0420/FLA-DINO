@@ -24,7 +24,7 @@ All experiment settings live in `config.yaml`.
 
 
 ## Run
-
+Train:
 ```bash
 export DINO_EXPERIMENT="gastric_lite_lora_full"
 python train_lite.py
@@ -33,9 +33,21 @@ python train_lite.py
 export DINO_EXPERIMENT="gcss_lite_lora_full"
 python train_lite.py
 export DINO_EXPERIMENT="gcps_lite_lora_full"
-python gcps_lite_lora_full.py
+python train_lite.py
 export DINO_EXPERIMENT="glas_lite_lora_full"
 python train_lite.py
 ```
 
-
+Test:
+```bash
+export DINO_EXPERIMENT="gastric_lite_lora_full_test"
+python test.py
+export DINO_EXPERIMENT="seed_lite_lora_full_test"
+python test.py
+export DINO_EXPERIMENT="gcss_lite_lora_full_test"
+python test.py
+export DINO_EXPERIMENT="gcps_lite_lora_full_test"
+python test.py
+export DINO_EXPERIMENT="glas_lite_lora_full_test"
+python test.py
+```
