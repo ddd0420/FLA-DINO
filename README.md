@@ -16,11 +16,11 @@ Install the main packages:
 pip install requirements.txt
 ```
 
-## Config
+<!-- ## Config
 
 All experiment settings live in `config.yaml`.
 
-- Edit dataset paths, checkpoints, and model defaults there.
+- Edit dataset paths, checkpoints, and model defaults there. -->
 
 
 ## Run
