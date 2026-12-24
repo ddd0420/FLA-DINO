@@ -9,7 +9,8 @@ Clone the DINOv3 repository:
 git clone https://github.com/facebookresearch/dinov3.git
 ```
 
-The reference runs used Python 3.11.11, PyTorch 2.12.1+cu126, torchvision 0.27.1+cu126 and an RTX 4090. In a Python 3.11 environment.
+The reference runs used Python 3.11.11, PyTorch 2.12.1+cu126, torchvision 0.27.1+cu126 and an RTX 4090. 
+
 Install the main packages:
 ```bash
 pip install requirements.txt
