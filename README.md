@@ -1,8 +1,10 @@
 FLA-DINO: Frequency-Guided Lightweight Adaptation of DINOv3 for Gastric Histopathological Image Segmentation
 
 
-Clone the DINOv3 repository:
 
+
+## DINOv3 repository
+Clone the DINOv3 repository:
 ```bash
 git clone https://github.com/facebookresearch/dinov3.git
 ```
